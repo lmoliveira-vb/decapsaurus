@@ -1,4 +1,6 @@
 ---
+title: Tutorial Intro
+slug: Tutorial Intro
 sidebar_position: 1
 ---
 

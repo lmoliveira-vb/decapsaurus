@@ -1,0 +1,76 @@
+backend:
+  name: github
+  branch: main
+  repo: lmoliveira-vb/decapsaurus-teste
+
+local_backend: true
+
+# These lines should *not* be indented
+media_folder: "static/img" # Media files will be stored in the repo under static/images/uploads
+public_folder: "/img/" # The src attribute for uploaded media will begin with /images/uploads
+
+collections:
+- name: blog
+  label: "blog"
+  folder: blog
+  identifier_field: title
+  extension: md
+  widget: "list"
+  create: true
+  slug: "{{year}}-{{month}}-{{day}}-{{slug}}" # Filename template, e.g., YYYY-MM-DD-title.md
+  fields:
+    - { name: title, label: Title, widget: string }
+    - { name: body, label: Body, widget: markdown }
+    - { name: slug, label: Slug, widget: string }
+    - label: "Tags"
+      name: "tags"
+      widget: "list"
+    - label: "Autores"
+      name: "authors"
+      widget: "relation"
+      collection: "blog_authors" 
+      file: "authors"            
+      search_fields: ["authors.*.name"]
+      display_fields: ["authors.*.name"]
+      value_field: "authors.*.id" 
+      multiple: true  
+- name: docs
+  label: "docs"
+  folder: docs
+  identifier_field: title
+  extension: md
+  widget: "list"
+  create: true
+  slug: "{{year}}-{{month}}-{{day}}-{{slug}}" # Filename template, e.g., YYYY-MM-DD-title.md
+  fields:
+    - { name: title, label: Title, widget: string }
+    - { name: body, label: Body, widget: markdown }
+    - { name: slug, label: Slug, widget: string }
+    - label: "Tags"
+      name: "tags"
+      widget: "list"
+    - label: "Authors"
+      name: "authors"
+      widget: "list"
+      fields:
+        - { name: name, label: Name, widget: string }
+        - { name: title, label: Title, widget: string }
+        - { name: url, label: URL, widget: string }
+- name: "blog_authors"
+  label: "Autores do Blog"
+  files:
+    - name: "authors"
+      label: "Autores"
+      file: "blog/authors.yml"
+      description: "Lista de autores do blog"
+      fields:
+        - name: "authors"
+          label: "Autores"
+          label_singular: "Autor"
+          widget: "list"
+          fields:
+            - { label: "ID", name: "id", widget: "string", hint: "Chave única do autor" }
+            - { label: "Nome", name: "name", widget: "string" }
+            - { label: "Título", name: "title", widget: "string", required: false }
+            - { label: "URL", name: "url", widget: "string", required: false }
+            - { label: "Foto", name: "image_url", widget: "image", required: false }
