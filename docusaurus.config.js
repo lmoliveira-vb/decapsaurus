@@ -51,7 +51,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://lmoliveira-vb.github.io/admin/',
+            'https://lmoliveira-vb.github.io/decapsaurus-teste/admin/',
         },
         blog: {
           showReadingTime: true,
@@ -62,7 +62,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://lmoliveira-vb.github.io/admin/',
+            'https://lmoliveira-vb.github.io/decapsaurus-teste/admin/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
