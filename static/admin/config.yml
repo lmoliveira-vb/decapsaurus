@@ -28,12 +28,12 @@ collections:
     - label: "Autores"
       name: "authors"
       widget: "relation"
-      collection: "blog_authors" 
-      file: "authors"            
+      collection: "blog_authors"
+      file: "authors"     
       search_fields: ["authors.*.name"]
       display_fields: ["authors.*.name"]
       value_field: "authors.*.id" 
-      multiple: true  
+      multiple: true
 - name: docs
   label: "docs"
   folder: docs
