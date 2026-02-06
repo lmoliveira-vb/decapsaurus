@@ -23,12 +23,12 @@ const config = {
   url: 'https://lmoliveira-vb.github.io/',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/decapsaurus-teste/',
+  baseUrl: '/decapsaurus/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'lmoliveira-vb', // Usually your GitHub org/user name.
-  projectName: 'decapsaurus-teste', // Usually your repo name.
+  projectName: 'decapsaurus', // Usually your repo name.
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
@@ -51,7 +51,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://lmoliveira-vb.github.io/decapsaurus-teste/admin/',
+            'https://lmoliveira-vb.github.io/decapsaurus/admin/',
         },
         blog: {
           showReadingTime: true,
@@ -62,7 +62,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://lmoliveira-vb.github.io/decapsaurus-teste/admin/',
+            'https://lmoliveira-vb.github.io/decapsaurus/admin/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -98,7 +98,7 @@ const config = {
           },
           {to: '/blog', label: 'Blog', position: 'left'},
           {
-            href: 'https://github.com/lmoliveira-vb/dedecapsaurus-teste/',
+            href: 'https://github.com/lmoliveira-vb/dedecapsaurus/',
             label: 'GitHub',
             position: 'right',
           },
