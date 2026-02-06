@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdecapsaurus=globalThis.webpackChunkdecapsaurus||[]).push([[1903],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/decapsaurus/blog","blogTitle":"Blog","authorsListPath":"/decapsaurus/blog/authors"}')}}]);
